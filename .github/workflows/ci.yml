@@ -21,7 +21,8 @@ jobs:
         run: |
           NVMRC_VER=$(cat .nvmrc)
           VER=${NVMRC_VER%%.*}
-          echo "node-versions=[\"$((VER-2))\",\"$VER\"]" >> $GITHUB_OUTPUT
+          # Keep the minimum supported major independent of the development runtime.
+          echo "node-versions=[\"22\",\"24\",\"$VER\"]" >> $GITHUB_OUTPUT
           echo "nvmrc-version=$VER" >> $GITHUB_OUTPUT
   lint:
     name: Lint
