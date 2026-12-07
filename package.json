@@ -5,7 +5,7 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Brightspace/d2l-license-checker"
+    "url": "https://github.com/Brightspace/d2l-license-checker.git"
   },
   "license": "Apache-2.0",
   "author": "D2L Corporation",
