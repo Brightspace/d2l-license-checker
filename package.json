@@ -44,7 +44,7 @@
     "@eslint-community/eslint-plugin-eslint-comments": "^4",
     "@eslint/compat": "^2",
     "chai": "^6",
-    "d2l-test-reporting": "^6",
+    "d2l-test-reporting": "^7",
     "editorconfig-checker": "^7",
     "eslint": "^9",
     "eslint-config-brightspace": "^4",
